@@ -1,154 +1,921 @@
-VELLUM LIFE GROUP
-		SERVICES
-		ABOUT
-		HOW IT WORKS
-		GET A QUOTE
-LIFE INSURANCE SOLUTIONS
-PRESERVING WHAT
-MATTERS MOST.
-YOUR LEGACY, PROTECTED.
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vellum Life Group | Life Insurance Solutions</title>
+  <meta name="description" content="Personalized life insurance guidance from Vellum Life Group. Request a free quote or verify licensing through NIPR.">
+  <style>
+    :root {
+      --ink: #17211d;
+      --muted: #66736e;
+      --paper: #faf7f0;
+      --card: #ffffff;
+      --line: #e6dfd4;
+      --gold: #b78a45;
+      --gold-dark: #8b6531;
+      --forest: #263f35;
+      --error: #a13d35;
+      --success: #2e6f49;
+      color-scheme: light;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
 
-At Vellum Life Group, we help families and individuals secure their financial future with personalized coverage — thoughtfully chosen, built to endure.
-GET A FREE QUOTE
-OUR COVERAGE
-SPEAK WITH AN ADVISOR
-EVA IKONOMAKOS
-📞
-PHONE / TEXT
-917-363-3554
-✉
-EMAIL
-[email protected]
-🌐
-WEBSITE
-vellumlifegroup.com
-VELLUM — THE MATERIAL OF ENDURING DOCUMENTS. WE PROTECT WHAT YOU'VE BUILT, FOR THOSE YOU LOVE.
-500+
-FAMILIES PROTECTED
-$50M+
-COVERAGE WRITTEN
-10+
-CARRIER PARTNERS
-24 Hr
-RESPONSE TIME
-WHAT WE OFFER
-COVERAGE FOR EVERY STAGE OF LIFE
+    * {
+      box-sizing: border-box;
+    }
 
-Whether you're just starting a family or planning your legacy, we find the right policy for where you are in life.
-01
-TERM LIFE INSURANCE
-Affordable coverage for a defined period — 10, 20, or 30 years. Maximum protection at the lowest cost, ideal for growing families.
-LEARN MORE →
-02
-WHOLE LIFE INSURANCE
-Lifetime protection with guaranteed cash value that grows over time. A cornerstone of long-term financial planning and wealth building.
-LEARN MORE →
-03
-UNIVERSAL LIFE
-Flexible premiums and adjustable benefits that adapt as your needs change. Combines lasting protection with tax-advantaged savings.
-LEARN MORE →
-04
-FINAL EXPENSE INSURANCE
-Simple, dignified coverage for end-of-life costs so your loved ones are never left with unexpected financial burdens at a difficult time.
-LEARN MORE →
-05
-BUSINESS LIFE INSURANCE
-Key person coverage, buy-sell agreements, and continuity solutions designed to protect your company's future and your partners.
-LEARN MORE →
-06
-FAMILY PLANNING POLICIES
-Bundled strategies that protect every member of your household — from newborns to aging parents — under one comprehensive plan.
-LEARN MORE →
+    html {
+      scroll-behavior: smooth;
+    }
 
-VELLUM WAS THE MATERIAL USED FOR THE WORLD'S MOST ENDURING DOCUMENTS — DEEDS, WILLS, AND DECLARATIONS.  WE CARRY THAT SAME COMMITMENT TO WHAT LASTS.
-— VELLUM LIFE GROUP
-WHY CHOOSE US
-A PARTNER YOU CAN TRUST
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+    }
 
-We're not just placing policies — we're building lasting relationships and protecting what you've worked hard to create.
-01
-PERSONALIZED GUIDANCE
-Every client receives one-on-one attention. We take time to understand your life before recommending any coverage.
-02
-MULTIPLE CARRIER ACCESS
-We shop across top-rated carriers to find the best coverage at the most competitive rate — for you, not for us.
-03
-TRANSPARENT PROCESS
-No jargon. No pressure. We walk you through every step until you feel fully confident in your decision.
-04
-LONG-TERM SUPPORT
-We stay with you after the sale — for annual reviews, life changes, and claims support when it matters most.
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
+    .container {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
 
-MEET YOUR ADVISOR
-EVA IKONOMAKOS
-FOUNDER & LICENSED INSURANCE ADVISOR
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid rgba(230, 223, 212, 0.8);
+      background: rgba(250, 247, 240, 0.95);
+      backdrop-filter: blur(12px);
+    }
 
-With over 15 years of experience across financial services, healthcare, and international business, Eva understands that life rarely follows a straight line. That's exactly why she founded Vellum Life Group — to offer life insurance guidance that is as thoughtful, personal, and adaptable as the lives it protects.
-BASED IN
-New York, NY
-SERVING
-Clients Nationwide
-SPECIALTY
-Life Insurance & Legacy Planning
-WORK WITH EVA
-GETTING STARTED
-HOW IT WORKS
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 24px;
+    }
 
-Getting covered is simpler than you think. Here's what to expect from your first call to your policy in hand.
-01
-FREE CONSULTATION
-A no-obligation call with Eva to discuss your goals, family situation, and coverage needs.
-02
-CUSTOM QUOTE
-We compare options from multiple top-rated carriers and present the best fits for your life and budget.
-03
-APPLY & APPROVE
-A simple application process. Many policies are approved quickly — sometimes the very same day.
-04
-STAY PROTECTED
-Your family is covered. We check in regularly to ensure your policy keeps pace with your life.
-READY TO PROTECT YOUR FAMILY?
-A free, no-obligation quote takes less than five minutes.
-CALL 917-363-3554
-REQUEST ONLINE
-GET IN TOUCH
-REQUEST YOUR FREE QUOTE
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.1rem, 2vw, 1.45rem);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
 
-Fill out the form and Eva will be in touch within 24 hours — no pressure, no obligation.
-FIRST NAME
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
 
-LAST NAME
+    .nav-links a:hover,
+    .nav-links a:focus {
+      color: var(--ink);
+    }
 
-PHONE NUMBER
+    .button,
+    button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      padding: 0 22px;
+      background: var(--gold);
+      color: #fff;
+      cursor: pointer;
+      font: inherit;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: transform 160ms ease, background 160ms ease, border-color 160ms ease;
+    }
 
-EMAIL ADDRESS
+    .button:hover,
+    .button:focus,
+    button:hover,
+    button:focus {
+      background: var(--gold-dark);
+      transform: translateY(-1px);
+    }
 
-COVERAGE INTEREST
-                Select a coverage type...
-                Term Life Insurance
-                Whole Life Insurance
-                Universal Life Insurance
-                Final Expense Insurance
-                Business Life Insurance
-                Not Sure — Need Guidance
-              
-MESSAGE (OPTIONAL)
-SEND MY REQUEST →
-EVA IKONOMAKOS
-LICENSED INSURANCE ADVISOR · VELLUM LIFE GROUP
-📞
-PHONE / TEXT
-917-363-3554
-✉
-EMAIL
-[email protected]
-🌐
-WEBSITE
-vellumlifegroup.com
-Licensed to serve clients across multiple states. We work with top-rated, A-rated carriers to find the right coverage for you and your family.
-VELLUM LIFE GROUP
-© 2025 Vellum Life Group. All rights reserved.
-		SERVICES
-		ABOUT
-		CONTACT
+    .button.secondary {
+      background: transparent;
+      border-color: var(--line);
+      color: var(--ink);
+    }
+
+    .button.secondary:hover,
+    .button.secondary:focus {
+      background: #fff;
+      border-color: var(--gold);
+    }
+
+    .hero {
+      padding: 84px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+      gap: clamp(32px, 6vw, 72px);
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      color: var(--gold-dark);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.08;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(3.2rem, 9vw, 7rem);
+      letter-spacing: -0.06em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(2.2rem, 6vw, 4.75rem);
+      letter-spacing: -0.045em;
+    }
+
+    h3 {
+      margin: 0 0 12px;
+      font-size: 1.35rem;
+    }
+
+    .lede {
+      max-width: 680px;
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .advisor-card,
+    .quote-form,
+    .info-card,
+    .service-card,
+    .step-card {
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: var(--card);
+      box-shadow: 0 20px 60px rgba(38, 63, 53, 0.08);
+    }
+
+    .advisor-card {
+      padding: 28px;
+    }
+
+    .advisor-name {
+      margin: 0 0 18px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2rem;
+      line-height: 1.1;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 16px;
+      margin: 26px 0;
+    }
+
+    .contact-row {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .icon {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: #f5ecdc;
+      color: var(--gold-dark);
+      font-weight: 800;
+    }
+
+    .label {
+      display: block;
+      color: var(--muted);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .value {
+      display: block;
+      font-weight: 700;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 48px;
+    }
+
+    .stat {
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+    }
+
+    .stat strong {
+      display: block;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1;
+    }
+
+    .stat span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    section {
+      padding: 76px 0;
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: minmax(0, 0.8fr) minmax(260px, 0.6fr);
+      gap: 32px;
+      align-items: end;
+      margin-bottom: 36px;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .services-grid,
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .service-card,
+    .step-card,
+    .info-card {
+      padding: 28px;
+    }
+
+    .number {
+      display: inline-flex;
+      margin-bottom: 20px;
+      color: var(--gold-dark);
+      font-size: 0.8rem;
+      font-weight: 900;
+      letter-spacing: 0.16em;
+    }
+
+    .service-card p,
+    .step-card p,
+    .info-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .quote {
+      background: var(--forest);
+      color: #fff;
+      padding: 76px 0;
+    }
+
+    .quote blockquote {
+      width: min(900px, 100%);
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 5vw, 4.4rem);
+      line-height: 1.12;
+      letter-spacing: -0.045em;
+    }
+
+    .quote cite {
+      display: block;
+      margin-top: 24px;
+      color: #d9c6a9;
+      font-style: normal;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .about-grid,
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.8fr) minmax(280px, 1fr);
+      gap: clamp(28px, 6vw, 64px);
+      align-items: start;
+    }
+
+    .fact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .fact {
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 18px;
+      background: #fff;
+    }
+
+    .cta-band {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: #fff;
+      padding: 44px 0;
+    }
+
+    .cta-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .cta-inner h2 {
+      font-size: clamp(1.9rem, 4vw, 3.4rem);
+    }
+
+    .quote-form {
+      padding: 30px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .field {
+      display: grid;
+      gap: 8px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      color: var(--muted);
+      font-size: 0.74rem;
+      font-weight: 900;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+      padding: 14px 16px;
+      outline: none;
+      transition: border-color 160ms ease, box-shadow 160ms ease;
+    }
+
+    textarea {
+      min-height: 132px;
+      resize: vertical;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 4px rgba(183, 138, 69, 0.16);
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .form-status {
+      min-height: 24px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .form-status.error {
+      color: var(--error);
+    }
+
+    .form-status.success {
+      color: var(--success);
+    }
+
+    .site-footer {
+      padding: 42px 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (max-width: 860px) {
+      .nav {
+        flex-wrap: wrap;
+        padding: 16px 0;
+      }
+
+      .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+        overflow-x: auto;
+      }
+
+      .hero-grid,
+      .section-heading,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stats,
+      .services-grid,
+      .steps-grid,
+      .fact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .cta-inner,
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .container {
+        width: min(100% - 24px, 1120px);
+      }
+
+      .stats,
+      .services-grid,
+      .steps-grid,
+      .fact-grid,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .button,
+      button {
+        width: 100%;
+      }
+
+      .hero {
+        padding-top: 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Primary navigation">
+      <a class="brand" href="#top">Vellum Life Group</a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#process">How it works</a>
+        <a href="#contact">Get a quote</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Life insurance solutions</p>
+          <h1>Preserving what matters most.</h1>
+          <p class="lede">Your legacy, protected. At Vellum Life Group, we help families and individuals secure their financial future with personalized coverage, thoughtfully chosen and built to endure.</p>
+          <div class="actions" aria-label="Primary actions">
+            <a class="button" href="#contact">Get a free quote</a>
+            <a class="button secondary" href="#services">Our coverage</a>
+            <a class="button secondary" href="tel:+19173633554">Speak with an advisor</a>
+          </div>
+        </div>
+
+        <aside class="advisor-card" aria-labelledby="advisor-card-title">
+          <p class="eyebrow">Your advisor</p>
+          <h2 id="advisor-card-title" class="advisor-name">Eva Ikonomakos</h2>
+          <div class="contact-list">
+            <a class="contact-row" href="tel:+19173633554">
+              <span class="icon" aria-hidden="true">P</span>
+              <span>
+                <span class="label">Phone / Text</span>
+                <span class="value">917-363-3554</span>
+              </span>
+            </a>
+            <a class="contact-row" href="mailto:eva@vellumlifegroup.com">
+              <span class="icon" aria-hidden="true">@</span>
+              <span>
+                <span class="label">Email</span>
+                <span class="value">eva@vellumlifegroup.com</span>
+              </span>
+            </a>
+            <a class="contact-row" href="https://vellumlifegroup.com">
+              <span class="icon" aria-hidden="true">W</span>
+              <span>
+                <span class="label">Website</span>
+                <span class="value">vellumlifegroup.com</span>
+              </span>
+            </a>
+          </div>
+          <a class="button secondary" href="https://pdb.nipr.com/npn-lookup/" target="_blank" rel="noopener">Verify license on NIPR</a>
+        </aside>
+      </div>
+
+      <div class="container stats" aria-label="Company highlights">
+        <div class="stat"><strong>500+</strong><span>Families protected</span></div>
+        <div class="stat"><strong>$50M+</strong><span>Coverage written</span></div>
+        <div class="stat"><strong>10+</strong><span>Carrier partners</span></div>
+        <div class="stat"><strong>24 Hr</strong><span>Response time</span></div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">What we offer</p>
+            <h2>Coverage for every stage of life</h2>
+          </div>
+          <p>Whether you're just starting a family or planning your legacy, we find the right policy for where you are in life.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="number">01</span>
+            <h3>Term Life Insurance</h3>
+            <p>Affordable coverage for a defined period - 10, 20, or 30 years. Maximum protection at the lowest cost, ideal for growing families.</p>
+          </article>
+          <article class="service-card">
+            <span class="number">02</span>
+            <h3>Whole Life Insurance</h3>
+            <p>Lifetime protection with guaranteed cash value that grows over time. A cornerstone of long-term financial planning and wealth building.</p>
+          </article>
+          <article class="service-card">
+            <span class="number">03</span>
+            <h3>Universal Life</h3>
+            <p>Flexible premiums and adjustable benefits that adapt as your needs change. Combines lasting protection with tax-advantaged savings.</p>
+          </article>
+          <article class="service-card">
+            <span class="number">04</span>
+            <h3>Final Expense Insurance</h3>
+            <p>Simple, dignified coverage for end-of-life costs so loved ones are never left with unexpected financial burdens.</p>
+          </article>
+          <article class="service-card">
+            <span class="number">05</span>
+            <h3>Business Life Insurance</h3>
+            <p>Key person coverage, buy-sell agreements, and continuity solutions designed to protect your company's future and your partners.</p>
+          </article>
+          <article class="service-card">
+            <span class="number">06</span>
+            <h3>Family Planning Policies</h3>
+            <p>Bundled strategies that protect every member of your household - from newborns to aging parents - under one comprehensive plan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote" aria-label="Brand statement">
+      <div class="container">
+        <blockquote>Vellum was the material used for the world's most enduring documents - deeds, wills, and declarations. We carry that same commitment to what lasts.</blockquote>
+        <cite>Vellum Life Group</cite>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">Why choose us</p>
+          <h2>A partner you can trust</h2>
+          <p class="lede">We're not just placing policies - we're building lasting relationships and protecting what you've worked hard to create.</p>
+        </div>
+        <div class="services-grid" aria-label="Reasons to work with Vellum Life Group">
+          <article class="info-card">
+            <span class="number">01</span>
+            <h3>Personalized Guidance</h3>
+            <p>Every client receives one-on-one attention. We take time to understand your life before recommending any coverage.</p>
+          </article>
+          <article class="info-card">
+            <span class="number">02</span>
+            <h3>Multiple Carrier Access</h3>
+            <p>We shop across top-rated carriers to find the best coverage at the most competitive rate - for you, not for us.</p>
+          </article>
+          <article class="info-card">
+            <span class="number">03</span>
+            <h3>Transparent Process</h3>
+            <p>No jargon. No pressure. We walk you through every step until you feel fully confident in your decision.</p>
+          </article>
+          <article class="info-card">
+            <span class="number">04</span>
+            <h3>Long-Term Support</h3>
+            <p>We stay with you after the sale - for annual reviews, life changes, and claims support when it matters most.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="advisor-title">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">Meet your advisor</p>
+          <h2 id="advisor-title">Eva Ikonomakos</h2>
+          <p class="lede">Founder &amp; Licensed Insurance Advisor</p>
+        </div>
+        <div>
+          <p>With over 15 years of experience across financial services, healthcare, and international business, Eva understands that life rarely follows a straight line. That's exactly why she founded Vellum Life Group - to offer life insurance guidance that is as thoughtful, personal, and adaptable as the lives it protects.</p>
+          <div class="fact-grid">
+            <div class="fact"><span class="label">Based in</span><strong>New York, NY</strong></div>
+            <div class="fact"><span class="label">Serving</span><strong>Clients Nationwide</strong></div>
+            <div class="fact"><span class="label">Specialty</span><strong>Life Insurance &amp; Legacy Planning</strong></div>
+          </div>
+          <div class="actions">
+            <a class="button" href="#contact">Work with Eva</a>
+            <a class="button secondary" href="https://pdb.nipr.com/npn-lookup/" target="_blank" rel="noopener">NIPR license lookup</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Getting started</p>
+            <h2>How it works</h2>
+          </div>
+          <p>Getting covered is simpler than you think. Here's what to expect from your first call to your policy in hand.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="number">01</span>
+            <h3>Free Consultation</h3>
+            <p>A no-obligation call with Eva to discuss your goals, family situation, and coverage needs.</p>
+          </article>
+          <article class="step-card">
+            <span class="number">02</span>
+            <h3>Custom Quote</h3>
+            <p>We compare options from multiple top-rated carriers and present the best fits for your life and budget.</p>
+          </article>
+          <article class="step-card">
+            <span class="number">03</span>
+            <h3>Apply &amp; Approve</h3>
+            <p>A simple application process. Many policies are approved quickly - sometimes the very same day.</p>
+          </article>
+          <article class="step-card">
+            <span class="number">04</span>
+            <h3>Stay Protected</h3>
+            <p>Your family is covered. We check in regularly to ensure your policy keeps pace with your life.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <p class="eyebrow">Ready to protect your family?</p>
+          <h2 id="cta-title">A free, no-obligation quote takes less than five minutes.</h2>
+        </div>
+        <div class="actions">
+          <a class="button secondary" href="tel:+19173633554">Call 917-363-3554</a>
+          <a class="button" href="#contact">Request online</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Get in touch</p>
+          <h2>Request your free quote</h2>
+          <p class="lede">Fill out the form and Eva will be in touch within 24 hours - no pressure, no obligation.</p>
+          <div class="contact-list">
+            <a class="contact-row" href="tel:+19173633554">
+              <span class="icon" aria-hidden="true">P</span>
+              <span>
+                <span class="label">Phone / Text</span>
+                <span class="value">917-363-3554</span>
+              </span>
+            </a>
+            <a class="contact-row" href="mailto:eva@vellumlifegroup.com">
+              <span class="icon" aria-hidden="true">@</span>
+              <span>
+                <span class="label">Email</span>
+                <span class="value">eva@vellumlifegroup.com</span>
+              </span>
+            </a>
+            <a class="contact-row" href="https://pdb.nipr.com/npn-lookup/" target="_blank" rel="noopener">
+              <span class="icon" aria-hidden="true">N</span>
+              <span>
+                <span class="label">License verification</span>
+                <span class="value">Open NIPR lookup</span>
+              </span>
+            </a>
+          </div>
+          <p>Licensed to serve clients across multiple states. We work with top-rated, A-rated carriers to find the right coverage for you and your family.</p>
+        </div>
+
+        <form class="quote-form" id="quote-form" action="mailto:eva@vellumlifegroup.com" method="post" enctype="text/plain" aria-describedby="form-help" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="first-name">First name</label>
+              <input id="first-name" name="firstName" autocomplete="given-name" required>
+            </div>
+            <div class="field">
+              <label for="last-name">Last name</label>
+              <input id="last-name" name="lastName" autocomplete="family-name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field full">
+              <label for="coverage">Coverage interest</label>
+              <select id="coverage" name="coverage" required>
+                <option value="">Select a coverage type...</option>
+                <option>Term Life Insurance</option>
+                <option>Whole Life Insurance</option>
+                <option>Universal Life Insurance</option>
+                <option>Final Expense Insurance</option>
+                <option>Business Life Insurance</option>
+                <option>Not Sure - Need Guidance</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="message">Message (optional)</label>
+              <textarea id="message" name="message" placeholder="Tell us about your goals, timeline, or any questions."></textarea>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit">Send my request</button>
+            <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
+          </div>
+          <p class="sr-only" id="form-help">Submitting this form opens your email app with the quote request filled in.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Vellum Life Group</strong><br>
+        <span>&copy; 2025 Vellum Life Group. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="https://pdb.nipr.com/npn-lookup/" target="_blank" rel="noopener">NIPR</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var contactEmail = "eva@vellumlifegroup.com";
+      var form = document.getElementById("quote-form");
+      var status = document.getElementById("form-status");
+
+      function value(id) {
+        return document.getElementById(id).value.trim();
+      }
+
+      function setStatus(message, type) {
+        status.textContent = message;
+        status.className = "form-status" + (type ? " " + type : "");
+      }
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        setStatus("", "");
+
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          setStatus("Please complete the required fields before sending.", "error");
+          return;
+        }
+
+        var firstName = value("first-name");
+        var lastName = value("last-name");
+        var phone = value("phone");
+        var email = value("email");
+        var coverage = value("coverage");
+        var message = value("message") || "No additional message provided.";
+        var fullName = firstName + " " + lastName;
+        var subject = "Life insurance quote request from " + fullName;
+        var body = [
+          "New quote request from vellumlifegroup.com",
+          "",
+          "Name: " + fullName,
+          "Phone: " + phone,
+          "Email: " + email,
+          "Coverage interest: " + coverage,
+          "",
+          "Message:",
+          message
+        ].join("\n");
+
+        window.location.href = "mailto:" + contactEmail +
+          "?subject=" + encodeURIComponent(subject) +
+          "&body=" + encodeURIComponent(body);
+        setStatus("Your email app should open with the request filled in.", "success");
+      });
+    }());
+  </script>
+</body>
+</html>
